@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elementos Visuais com HTML/CSS</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body>
+  <nav class="main-menu">
+    <ul>
+      <li>
+        <a href="#">Elementos de Navegação</a>
+        <ul class="submenu">
+          <li><a href="#accordion">Accordion</a></li>
+          <li><a href="#tabs">Abas</a></li>
+          <li><a href="#timeline">Timeline</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#">Elementos de Exibição dinâmica</a>
+        <ul class="submenu">
+          <li><a href="#lightbox">Lightbox</a></li>
+          <li><a href="#flip-card">FlipCards</a></li>
+          <li><a href="#carousel">Carrossel</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#">Elementos de Animação e Efeitos</a>
+        <ul class="submenu">
+          <li><a href="#parallax">Parallax Scrolling</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+
+  <section id="parallax">
+    <h2>Efeito parallax</h2>
+    <section id="parallax1">
+      <div class="parallax">
+        <img src="https://picsum.photos/id/669/300/300" alt="the back of random person">
+        <img src="https://assets.codepen.io/1480814/pexels-pixaby-62655.jpg" alt="an ea">
+        <img src="https://picsum.photos/id/326/300/300" alt="a cup of something">
+      </div>
+    </section>
+  </section>
+
+  <nav class="secondary-menu">
+    <ul>
+      <li>
+        <a href="#">Seção Extra 1</a>
+        <ul class="submenu">
+          <li><a href="#extra1">Extra 1.1</a></li>
+          <li><a href="#extra2">Extra 1.2</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#">Seção Extra 2</a>
+        <ul class="submenu">
+          <li><a href="#extra3">Extra 2.1</a></li>
+          <li><a href="#extra4">Extra 2.2</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1>Elementos Visuais Interativos com HTML/CSS</h1>
+    <p>Explore cada seção para ver diferentes componentes visuais implementados com HTML e CSS.</p>
+  </header>
+
+  <section id="carousel">
+    <h2>Carrossel</h2>
+    </section>
+
+  <section id="accordion">
+    <h2>Accordion</h2>
+
+    <section id="accordion1">
+      <div class="basico">
+        <details class="basic-accordion">
+          <summary>Elemento Acordeon Básico</summary>
+          <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Harum cum nihil hic modi eos eveniet mollitia quas ea sed incidunt, asperiores quasi tempore laudantium nobis ratione commodi in necessitatibus illo.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="accordion2">
+      <div class="accordion">
+        <input type="checkbox" id="abrir2">
+        <label for="abrir2">Clique para abrir o conteúdo do Accordion 2</label>
+        <div class="content">
+          <p>Maria</p>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia possimus odit eum libero, impedit facere ad delectus fuga ducimus dolor, dolorum maxime id? Sequi quae soluta qui cum dolores earum?</p>
+        </div>
+      </div>
+    </section>
+
+  </section>
+
+  <section id="tabs">
+    <h2>Tabs (Abas)</h2>
+    <section class="senai3tab">
+      <div class="senai3-tabs">
+
+        <input type="radio" name="senai3-tabs" id="senai3-tabone" checked="checked">
+        <label for="senai3-tabone">First Tab</label>
+        <div class="senai3-tab">
+          <h1>First Tab Content</h1>
+          <p>Neil</p>
+        </div>
+
+        <input type="radio" name="senai3-tabs" id="senai3-tabtwo">
+        <label for="senai3-tabtwo">Second Tab</label>
+        <div class="senai3-tab">
+          <h1>Second Tab Content</h1>
+          <p>Ama</p>
+        </div>
+
+        <input type="radio" name="senai3-tabs" id="senai3-tabthree">
+        <label for="senai3-tabthree">Third Tab</label>
+        <div class="senai3-tab">
+          <h1>Third Tab Content</h1>
+          <p>Maria Julia</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="senai3tab-alt">
+      <div class="senai3-tabs-alt">
+        <input type="radio" name="senai3-tabs2" id="senai3-tabfour" checked>
+        <label for="senai3-tabfour">Fourth Tab</label>
+        <div class="senai3-tab">
+          <h1>Fourth Tab Content</h1>
+          <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Accusantium voluptate vero ducimus libero iusto nam ullam? Dolores beatae recusandae corporis at eius, sunt, officia, totam reiciendis minus tenetur laudantium odio.</p>
+        </div>
+        <input type="radio" name="senai3-tabs2" id="senai3-tabfive">
+        <label for="senai3-tabfive">Fifth Tab</label>
+        <div class="senai3-tab">
+          <h1>Fifth Tab Content</h1>
+          <p>Neymar</p>
+        </div>
+      </div>
+    </section>
+  </section>
+  </section>
+
+  <section id="parallax" class="parallax">
+    <div class="parallax__overlay">
+      <h2>Efeito Parallax</h2>
+      <p>Seção com efeito parallax (camada de fundo se move mais devagar que o conteúdo).</p>
+      <a class="btn" href="#cards">Veja os Cards</a>
+    </div>
+  </section>
+
+  <section id="parallax2" class="parallax2">
+    <div class="parallax2__overlay">
+      <h2>Parallax Noturno</h2>
+      <p>Um novo estilo de parallax com brilho e movimento suave.</p>
+      <a class="btn2" href="#modals">Explorar Modals</a>
+    </div>
+  </section>
+
+  <section id="cards">
+    <h2>Cards</h2>
+    </section>
+
+  <section id="modals">
+    <h2>Modals/Pop-Ups</h2>
+    </section>
+
+  <section id="lightbox">
+    <h2>Galeria de Imagens com Lightbox</h2>
+    </section>
+
+  <section id="timeline">
+    <h2>Timeline</h2>
+    
+    <div class="timeline-wrapper">
+
+      <h3>Clássico Vertical</h3>
+      <div class="timeline-classic">
+        
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h4>2023 - O Início</h4>
+            <p>O projeto começa. Definição de requisitos, pesquisa de mercado e planejamento inicial da arquitetura.</p>
+          </div>
+        </div>
+        
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h4>2024 - Desenvolvimento</h4>
+            <p>Construção do back-end, desenvolvimento do front-end e primeiras integrações com APIs externas.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h4>2025 - Lançamento</h4>
+            <p>Fase de testes (QA), correção de bugs, otimizações de performance e deploy para produção.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <h3>Simples à Esquerda</h3>
+      <div class="timeline-simple">
+
+        <div class="timeline-simple-item">
+          <div class="timeline-simple-content">
+            <h4>Fase A: Descoberta</h4>
+            <p>Análise de mercado e definição do público-alvo principal.</p>
+          </div>
+        </div>
+
+        <div class="timeline-simple-item">
+          <div class="timeline-simple-content">
+            <h4>Fase B: Design</h4>
+            <p>Criação de wireframes, mockups e protótipo navegável no Figma.</p>
+          </div>
+        </div>
+
+        <div class="timeline-simple-item">
+          <div class="timeline-simple-content">
+            <h4>Fase C: Implementação</h4>
+            <p>Codificação da solução e integração de sistemas de pagamento.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <h3>Horizontal</h3>
+      <div class="timeline-horizontal">
+
+        <div class="timeline-horizontal-item">
+          <div class="timeline-horizontal-content">
+            <h5>Passo 1</h5>
+            <p>Registro</p>
+          </div>
+          <div class="timeline-horizontal-marker">Q1</div>
+        </div>
+
+        <div class="timeline-horizontal-item">
+          <div class="timeline-horizontal-content">
+            <h5>Passo 2</h5>
+            <p>Configuração</p>
+          </div>
+          <div class="timeline-horizontal-marker">Q2</div>
+        </div>
+
+        <div class="timeline-horizontal-item">
+          <div class="timeline-horizontal-content">
+            <h5>Passo 3</h5>
+            <p>Uso</p>
+          </div>
+          <div class="timeline-horizontal-marker">Q3</div>
+        </div>
+
+        <div class="timeline-horizontal-item">
+          <div class="timeline-horizontal-content">
+            <h5>Passo 4</h5>
+            <p>Feedback</p>
+          </div>
+          <div class="timeline-horizontal-marker">Q4</div>
+        </div>
+
+      </div>
+
+    </div>
+    </section>
+
+  <section id="flip-card">
+    <h2>Flip Cards</h2>
+    </section>
+
+  <footer>
+    <p>© 2025 - Elementos Visuais com HTML e CSS</p>
+    <p>Professora Andreza Quintas</p>
+  </footer>
+</body>
+</html>
